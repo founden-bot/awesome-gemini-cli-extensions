@@ -224,6 +224,7 @@
 ## Cloud & Dev Tools
 
 - [MCP Toolbox](https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin) - Develop and query your custom tools using the power of natural language, directly from your command line through MCP Toolbox. Go from an idea to a running, invocable tool in minutes, without ever leaving your terminal.
+- [FastGPU](https://github.com/founden-bot/fastgpu-gemini) - Live cloud GPU rental prices (H100, H200, B200, A100, RTX 5090, RTX 4090 and more) across GPU marketplaces, neoclouds and hyperscalers, the cheapest GPU setup that can run a given model or job, and LoRA, QLoRA or full fine-tune cost estimates. Hosted, read-only MCP server with no account or API key, a `GEMINI.md` context file, and `/fastgpu:price`, `/fastgpu:fit` and `/fastgpu:finetune` commands. Remote endpoint: `https://fastgpu.co/api/mcp`. Install: `gemini extensions install https://github.com/founden-bot/fastgpu-gemini`.
 
 ## Databases
 
